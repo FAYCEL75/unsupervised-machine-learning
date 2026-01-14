@@ -125,8 +125,8 @@ Aucune dépendance lourde (spaCy, modèles externes) → **reproductibilité max
 1. Cloner le repository
 
 ```bash
-git clone https://github.com/<username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/FAYCEL75/unsupervised-machine-learning.git
+cd unsupervised-machine-learning
 ```
 
 2. Installer les dépendances
