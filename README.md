@@ -1,3 +1,5 @@
+Link to github [project](https://github.com/FAYCEL75/unsupervised-machine-learning)
+
 # NLP Product Recommendation & Topic Modeling
 
 ## Analyse du catalogue e-commerce *The North Face*
